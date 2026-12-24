@@ -3,8 +3,8 @@ export const metadata = {
   description: 'Track TV shows and movies together with your household. Available on iOS and Android.',
 };
 
-const TESTFLIGHT_URL  = 'https://testflight.apple.com/join/7ERPVEyB';
-const PLAY_TESTING_URL = 'https://play.google.com/apps/testing/ca.logit.app';
+const APP_STORE_URL  = 'https://apps.apple.com/app/id6760734928';
+const PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=ca.logit.app';
 
 const FEATURES = [
   { emoji: '🎤', text: 'Log shows by voice — just speak' },
@@ -66,23 +66,6 @@ export default function DownloadPage() {
           ))}
         </div>
 
-        {/* Tester note */}
-        <div style={{
-          backgroundColor: '#0a1628',
-          borderRadius: 12,
-          padding: '16px 20px',
-          marginBottom: 32,
-          border: '1px solid #1282A2',
-        }}>
-          <p style={{ fontSize: 13, color: '#1282A2', fontWeight: 700, margin: '0 0 4px', letterSpacing: 0.5 }}>
-            🧪 YOU&apos;RE INVITED TO TEST LOGIT
-          </p>
-          <p style={{ fontSize: 13, color: '#8a9bb5', margin: 0, lineHeight: 1.5 }}>
-            This is an early access build. Your feedback helps us improve the app before launch.
-            Please send feedback to <a href="mailto:rudib997@gmail.com" style={{ color: '#1282A2' }}>rudib997@gmail.com</a>
-          </p>
-        </div>
-
         {/* Download buttons */}
         <p style={{ fontSize: 13, fontWeight: 700, color: '#8a9bb5', letterSpacing: 1, marginBottom: 16, textTransform: 'uppercase' }}>
           Download the app
@@ -92,7 +75,7 @@ export default function DownloadPage() {
           {/* iOS */}
           <div style={{ width: '100%', maxWidth: 320 }}>
             <p style={{ fontSize: 12, color: '#8a9bb5', margin: '0 0 8px', textAlign: 'left', fontWeight: 600 }}>📱 iPhone / iPad</p>
-            <a href={TESTFLIGHT_URL} style={{
+            <a href={APP_STORE_URL} style={{
               display: 'block',
               background: 'linear-gradient(to right, #034078, #1282A2)',
               color: '#fff',
@@ -103,17 +86,14 @@ export default function DownloadPage() {
               fontSize: 16,
               textAlign: 'center',
             }}>
-              Join on TestFlight →
+              Get it on the App Store →
             </a>
-            <p style={{ fontSize: 11, color: '#556070', margin: '8px 0 0', textAlign: 'center' }}>
-              Requires TestFlight app (free on App Store)
-            </p>
           </div>
 
           {/* Android */}
           <div style={{ width: '100%', maxWidth: 320, marginTop: 8 }}>
             <p style={{ fontSize: 12, color: '#8a9bb5', margin: '0 0 8px', textAlign: 'left', fontWeight: 600 }}>🤖 Android</p>
-            <a href={PLAY_TESTING_URL} style={{
+            <a href={PLAY_STORE_URL} style={{
               display: 'block',
               background: 'linear-gradient(to right, #034078, #1282A2)',
               color: '#fff',
@@ -124,11 +104,8 @@ export default function DownloadPage() {
               fontSize: 16,
               textAlign: 'center',
             }}>
-              Join on Google Play →
+              Get it on Google Play →
             </a>
-            <p style={{ fontSize: 11, color: '#556070', margin: '8px 0 0', textAlign: 'center' }}>
-              Tap the link on your Android device
-            </p>
           </div>
         </div>
 
